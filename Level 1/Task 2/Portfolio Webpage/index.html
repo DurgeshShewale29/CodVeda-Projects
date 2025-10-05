@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="about">
+      <div class="intro">
+        <h1>Hello, I'm [Your Name]</h1>
+        <p>Frontend Developer | Designer | Programmer</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects-container">
+        <div class="project-card">
+          <img
+            src="/images/portfolio-image.jpg"
+            alt="Project 1"
+            style="width: 100%; border-radius: 8px"
+          />
+          <h3>Portfolio Website</h3>
+          <p>
+            A personal portfolio website built with HTML, CSS, and JavaScript.
+          </p>
+          <a href="#" target="_blank">View Project</a>
+        </div>
+        <div class="project-card">
+          <img
+            src="/images/todo-image.png"
+            alt="Project 2"
+            style="width: 100%; border-radius: 8px"
+          />
+          <h3>Todo App</h3>
+          <p>
+            A simple task manager app with add, update, and delete
+            functionality.
+          </p>
+          <a href="#" target="_blank">View Project</a>
+        </div>
+        <div class="project-card">
+          <img
+            src="/images/whether-image.png"
+            alt="Project 3"
+            style="width: 100%; border-radius: 8px"
+          />
+          <h3>Weather App</h3>
+          <p>
+            Fetches real-time weather data using OpenWeather API and displays it
+            nicely.
+          </p>
+          <a href="#" target="_blank">View Project</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 [Your Name]. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
